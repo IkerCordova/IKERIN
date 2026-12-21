@@ -1,0 +1,5 @@
+- Concepto visual: "cine sobrio" (se ve de cine, se siente real): elegante en la forma, crudo en el contenido.
+- Paleta: negro #0A0A0B (80%), blanco hueso #F2F0EB (15%) y rojo #D7262E solo como acento (5%): una sola cosa roja por pantalla (el número, la palabra clave o el punto de grabar). Nada de colores vibrantes, dorado, look azul y naranja ni grano cálido.
+- Color: negros profundos sin aplastar, saturación baja, contraste medio-alto, luz de un solo lado, piel natural. Blanco y negro solo para hitos.
+- Texto: títulos en Anton en mayúsculas, subtítulos en Inter blancos con la palabra clave en rojo, números en monoespaciada; texto arriba, lejos de los botones. Sellos en cada video: contador "DÍA 037 / 365" en una esquina y la barra roja del año abajo.
+- Edición: cortes secos, sin transiciones, efectos ni emojis; zoom solo para remarcar el número.
